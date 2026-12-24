@@ -7,7 +7,7 @@ extern "C" ADC_HandleTypeDef hadc1;
 
 namespace
 {
-constexpr float adc_reference_voltage = 3.3f;
+constexpr float adc_reference_voltage = 3.19f;
 constexpr uint32_t temperature_interval_ms = 1000;
 constexpr uint32_t adc_timeout_ms = 10;
 constexpr uint32_t uart_timeout_ms = 10;

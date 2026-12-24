@@ -49,7 +49,7 @@ If an ADC read fails, the firmware sends `LM35: ADC read failed (<HAL status cod
 
 ## Temperature calculation
 
-For each reading, the application starts the ADC, polls for the result using STM32 HAL, and stops the conversion. It calculates the temperature as `ADC code × VREF+ / (4095 × 0.010 V/°C)`. The reference voltage and sampling interval are set to 3.3 V and 1000 ms in [`App/app.cpp`](App/app.cpp).
+For each reading, the application starts the ADC, polls for the result using STM32 HAL, and stops the conversion. It calculates the temperature as `ADC code × VREF+ / (4095 × 0.010 V/°C)`. The ADC reference voltage and 1000 ms sampling interval are configured in [`App/app.cpp`](App/app.cpp).
 
 ## Project structure
 
