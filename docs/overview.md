@@ -8,9 +8,9 @@ over USART1 at 115200 baud (8N1).
    then calls `App_Init()` from @ref app.h to send the startup message.
 2. The main loop calls `App_Loop()` to schedule measurements using the HAL tick.
    @ref LM35::read_celsius polls the 12-bit ADC and converts
-   the sample using a 3.3 V reference and the LM35 scale of 10 mV/°C.
-3. USART1 sends either the formatted temperature or the ADC error status.
+   the sample using the configured reference voltage of 3.19 V and the LM35 scale of 10 mV/°C.
+3. USART1 sends the formatted LM35 temperature readings and reports ADC errors.
    The @ref UART wrapper also provides interrupt and DMA transfers.
 
-The @ref swo.c module provides character output for the formatting library
-when ITM/SWO trace is enabled.
+The @ref swo.c module provides debug character output via ITM/SWO when trace
+is enabled.
