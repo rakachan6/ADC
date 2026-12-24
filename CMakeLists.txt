@@ -45,6 +45,7 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 # Add sources to executable
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     App/app.cpp
+    App/LM35/lm35.cpp
     App/SWO/swo.c
     App/UART/uart.cpp
     libs/printf/printf.c
@@ -54,6 +55,7 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     libs/printf
     App
+    App/LM35
     App/UART
 )
 

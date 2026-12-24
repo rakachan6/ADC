@@ -21,7 +21,6 @@
 
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
-#include "printf.h"
 #include "app.h"
 /* USER CODE END Includes */
 
@@ -100,7 +99,6 @@ int main(void)
   MX_ADC1_Init();
   MX_USART1_UART_Init();
   /* USER CODE BEGIN 2 */
-  printf_("ADC ready\n");
   App_Init();
   /* USER CODE END 2 */
 
