@@ -62,3 +62,8 @@ For each reading, the application starts the ADC, polls for the result using STM
 | [`Core/`](Core/) and [`Drivers/`](Drivers/) | Microcontroller initialization, STM32 HAL, and CMSIS |
 | [`ADC.ioc`](ADC.ioc) | STM32CubeMX peripheral configuration |
 | [`libs/printf/`](libs/printf/) | Output formatting library |
+
+## API documentation
+
+With Doxygen installed, run `doxygen Doxyfile` from the repository root and
+open `build/doxygen/html/index.html` in a browser.
