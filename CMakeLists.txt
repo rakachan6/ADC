@@ -44,13 +44,17 @@ target_link_directories(${CMAKE_PROJECT_NAME} PRIVATE
 
 # Add sources to executable
 target_sources(${CMAKE_PROJECT_NAME} PRIVATE
+    App/app.cpp
     App/SWO/swo.c
+    App/UART/uart.cpp
     libs/printf/printf.c
 )
 
 # Add include paths
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     libs/printf
+    App
+    App/UART
 )
 
 # Add project symbols (macros)
